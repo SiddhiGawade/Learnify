@@ -22,6 +22,3 @@ Welcome to **Learnify** – your modern learning hub! This project features a be
 
 ## Customization
 Feel free to modify the content, colors, and layout in `index.html` and `style.css` to suit your needs.
-
-## License
-This project is open source and available under the MIT License.
